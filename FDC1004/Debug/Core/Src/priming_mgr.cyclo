@@ -1,0 +1,6 @@
+../Core/Src/priming_mgr.c:23:6:SetInitialCapcitance	1
+../Core/Src/priming_mgr.c:34:6:ExecPrimingMgr	3
+../Core/Src/priming_mgr.c:65:9:GetLiquidStatus	1
+../Core/Src/priming_mgr.c:70:8:GetBaselineCapacitance	1
+../Core/Src/priming_mgr.c:75:9:IsPrimingInitialized	1
+../Core/Src/priming_mgr.c:80:6:ResetPrimingManager	1

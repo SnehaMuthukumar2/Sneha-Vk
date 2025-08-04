@@ -1,0 +1,9 @@
+../Core/Src/FDC1004.c:22:16:FDC1004_WriteReg	40	static
+../Core/Src/FDC1004.c:30:17:FDC1004_ReadReg	40	static
+../Core/Src/FDC1004.c:38:16:FDC1004_ConfigureMeasurement	24	static
+../Core/Src/FDC1004.c:47:16:FDC1004_TriggerMeasurement	24	static
+../Core/Src/FDC1004.c:55:16:FDC1004_ReadRaw	24	static
+../Core/Src/FDC1004.c:72:6:FDC1004_Init	4	static
+../Core/Src/FDC1004.c:77:9:FDC1004_MeasureChannel	16	static
+../Core/Src/FDC1004.c:89:8:FDC1004_RawToCapacitance	24	static
+../Core/Src/FDC1004.c:102:9:FDC1004_MeasureCapacitance	24	static
